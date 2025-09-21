@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Periodic Table</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        td{
+            word-wrap:break-word;
+        }
+    </style>
+</head>
+
+<body style="background-color: black; color: white;position: fixed;">
+    <center>
+    <h1 style="text-align: center; color: orange;">Periodic Table of Elements</h1>
+    <table style="margin-top: 10px; text-align: center; border:1px;">
+        <tr>
+            <td style="background-color: yellowgreen;">
+                1<br>H<br>Hydrogen<br>
+            </td>
+            <td style="empty-cells: hide;" colspan="16"></td>
+            <td style="background-color: rgb(83, 88, 73);">
+                2<br>He<br>Helium<br>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(167, 118, 28);">
+                3<br>Li<br>Lithium<br>
+            </td>
+            <td style="background-color: rgb(211, 211, 120);">
+                4<br>Be<br>Beryllium<br>
+            </td>
+            <td style="empty-cells: hide;" colspan="10"></td>
+            <td style="background-color: lightblue;">
+                5<br>B<br>Boron<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                6<br>C<br>Carbon<br>
+            </td>
+            <td style="background-color: lightcoral;">
+                7<br>N<br>Nitrogen<br>
+            </td>
+            <td style="background-color: lightpink;">
+                8<br>O<br>Oxygen<br>
+            </td>
+            <td style="background-color: lightgray;">
+                9<br>F<br>Fluorine<br>
+            </td>
+            <td style="background-color: rgb(76, 109, 109);">
+                10<br>Ne<br>Neon<br>
+            </td>
+        </tr>
+
+        <tr>
+            <td style="background-color: rgb(100, 91, 42);">
+                11<br>Na<br>Sodium<br>
+            </td>
+            <td style="background-color: yellowgreen;">
+                12<br>Mg<br>Magnesium<br>
+            </td>
+            <td style="empty-cells: hide;" colspan="10"></td>
+            <td style="background-color: lightseagreen;">
+                13<br>Al<br>Aluminium<br>
+            </td>
+            <td style="background-color: lightsteelblue;">
+                14<br>Si<br>Silicon<br>
+            </td>
+            <td style="background-color: rgb(88, 88, 67);">
+                15<br>P<br>Phosphorus<br>
+            </td>
+            <td style="background-color: rgb(58, 58, 42);">
+                16<br>S<br>Sulfur<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                17<br>Cl<br>Chlorine<br>
+            </td>
+            <td style="background-color: lightblue;">
+                18<br>Ar<br>Argon<br>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(179, 129, 81);">
+                19<br>K<br>Potassium<br>
+            </td>
+            <td style="background-color: rgb(155, 94, 66);">
+                20<br>Ca<br>Calcium<br>
+            </td>
+            <td style="background-color: lightcoral;">
+                21<br>Sc<br>Scandium<br>
+            </td>
+            <td style="background-color: lightpink;">
+                22<br>Ti<br>Titanium<br>
+            </td>
+            <td style="background-color: rgb(32, 119, 119);">
+                23<br>V<br>Vanadium<br>
+            </td>
+            <td style="background-color: rgb(78, 78, 71);">
+                24<br>Cr<br>Chromium<br>
+            </td>
+            <td style="background-color: lightseagreen;">
+                25<br>Mn<br>Manganese<br>
+            </td>
+            <td style="background-color: lightsteelblue;">
+                26<br>Fe<br>Iron<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                27<br>Co<br>Cobalt<br>
+            </td>
+            <td style="background-color: rgb(100, 90, 35);">
+                28<br>Ni<br>Nickel<br>
+            </td>
+            <td style="background-color: lightblue;">
+                29<br>Cu<br>Copper<br>
+            </td>
+            <td style="background-color: lightpink;">
+                30<br>Zn<br>Zinc<br>
+            </td>
+            <td style="background-color: lightgray;">
+                31<br>Ga<br>Gallium<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                32<br>Ge<br>Germanium<br>
+            </td>
+            <td style="background-color: lightcoral;">
+                33<br>As<br>Arsenic<br>
+            </td>
+            <td style="background-color: rgb(97, 97, 42);">
+                34<br>Se<br>Selenium<br>
+
+            </td>
+            <td style="background-color: rgb(76, 121, 121);">
+                35<br>Br<br>Bromine<br>
+            </td>
+            <td style="background-color: rgb(66, 49, 34);">
+                36<br>Kr<br>Krypton<br>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(182, 139, 86);">
+                37<br>K<br>Potassium<br>
+            </td>
+            <td style="background-color: rgb(141, 141, 111);">
+                38<br>Ca<br>Calcium<br>
+            </td>
+            <td style="background-color: lightgray;">
+                39<br>Sc<br>Scandium<br>
+            </td>
+            <td style="background-color: lightcoral;">
+              40<br>Ti<br>Titanium<br>
+            </td>
+            <td style="background-color: lightpink;">
+                41<br>V<br>Vanadium<br>
+            </td>
+            <td style="background-color: rgb(32, 119, 119);">
+                42<br>Cr<br>Chromium<br>
+            </td>
+            <td style="background-color: rgb(78, 78, 71);">
+                43<br>Mn<br>Manganese<br>
+            </td>
+            <td style="background-color: lightseagreen;">
+            44<br>Fe<br>Iron<br>
+            </td>
+            <td style="background-color: lightsteelblue;">
+                45<br>Co<br>Cobalt<br>
+            </td>
+            <td style="background-color: lightgreen;">   
+                46<br>Ni<br>Nickel<br>
+            </td>
+            <td style="background-color: rgb(100, 90, 35);">
+                47<br>Cu<br>Copper<br>
+            </td>
+            <td style="background-color: lightblue;">
+                48<br>Zn<br>Zinc<br>
+            </td>
+            <td style="background-color: lightpink;">
+                49<br>Ga<br>Gallium<br>
+            </td>
+            <td style="background-color: lightgray;">
+                50<br>Ge<br>Germanium<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                51<br>As<br>Arsenic<br>
+            </td>
+            <td style="background-color: lightcoral;">
+                52<br>Se<br>Selenium<br>
+            </td>
+            <td style="background-color: rgb(97, 97, 42);">
+                53<br>Br<br>Bromine<br>
+
+            </td>
+            <td style="background-color: rgb(76, 121, 121);">
+                54<br>Kr<br>Krypton<br>
+            </td>
+           
+        </tr>
+        <tr>
+            <td style="background-color: rgb(155, 94, 66);">
+                55<br>Rb<br>Rubidium<br>
+            </td>
+            <td style="background-color: rgb(138, 108, 54);">
+                56<br>Sr<br>Strontium<br>
+            </td>
+           
+            </td>
+            <td style="background-color: lightcoral;">
+                57<br>La<br>Lanthanum<br>
+            </td>
+            <td style="background-color: lightpink;">
+                72<br>Hf<br>Hafnium<br>
+            </td>
+            <td style="background-color: rgb(79, 79, 69);">
+                73<br>Ta<br>Tantalum<br>
+            </td>
+            <td style="background-color: rgb(64, 64, 59);">
+                74<br>W<br>Tungsten<br>
+            </td>
+            <td style="background-color: lightseagreen;">
+                75<br>Re<br>Rhenium<br>
+            </td>
+            <td style="background-color: lightsteelblue;">
+                76<br>Os<br>Osmium<br>
+
+            </td>
+            <td style="background-color: lightgreen;">
+                77<br>Ir<br>Iridium<br>
+            </td>
+            <td     style="background-color: rgb(127, 127, 112);">
+                78<br>Pt<br>Platinum<br>
+            </td>
+            <td style="background-color: gold;">
+                79<br>Au<br>Gold<br>
+            </td>
+            <td style="background-color: lightblue;"> 
+                80<br>Hg<br>Mercury<br>
+            </td>
+            <td style="background-color: lightpink;">
+                81<br>Tl<br>Thallium<br>
+            </td>
+            <td style="background-color: lightgray;">
+                82<br>Pb<br>Lead<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                83<br>Bi<br>Bismuth<br>
+            </td>
+            <td style="background-color: rgb(150, 105, 76);">
+                84<br>Po<br>Polonium<br>
+            </td>
+            <td style="background-color: rgb(102, 85, 61);">
+                85<br>At<br>Astatine<br>
+            </td>
+            <td style="background-color: rgb(66, 49, 34);">
+                86<br>Rn<br>Radon<br>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(115, 82, 58);">
+                87<br>Cs<br>Cesium<br>  
+        
+            </td>
+            <td style="background-color: rgb(138, 108, 54);">
+                88<br>Ba<br>Barium<br>
+
+            </td>
+            <td style="background-color: rgb(79, 79, 69);">
+                103<br>Lr<br>Lawrencium<br>
+
+            </td>
+            <td style="background-color: rgb(64, 64, 59);">
+                104<br>Rf<br>Rutherfordium<br>
+
+            </td>
+            <td style="background-color: lightseagreen;">
+                105<br>Db<br>Dubnium<br>
+
+            </td>
+            <td style="background-color: lightsteelblue;">
+                106<br>Sg<br>Seaborgium<br>
+
+            </td>
+            <td style="background-color: lightgreen;">
+                107<br>Bh<br>Bohrium<br>
+            </td>
+            <td style="background-color: rgb(127, 127, 112);">
+                108<br>Hs<br>Hassium<br>
+            </td>
+            <td style="background-color: gold;">
+                109<br>Mt<br>Meitnerium<br>
+            </td>
+            <td style="background-color: lightblue;">
+                110<br>Ds<br>Darmstadtium<br>
+            </td>
+            <td style="background-color: lightpink;">
+                111<br>Rg<br>Roentgenium<br>
+            </td>
+            <td style="background-color: lightgray;">
+                112<br>Cn<br>Copernicium<br>
+            </td>
+            <td style="background-color: lightgreen;">
+                113<br>Nh<br>Nihonium<br>
+            </td>
+            <td style="background-color: lightseagreen;">
+                114<br>Fl<br>Flerovium<br>
+            </td>
+            <td style="background-color: rgb(64, 64, 59);">
+                115<br>Mc<br>Moscovium<br>
+            </td>
+             <td style="background-color: rgb(79, 79, 69);">
+                116<br>Lv<br>Livermorium<br>
+            </td>
+            <td style="background-color: rgb(138, 108, 54);">
+                117<br>Ts<br>Tennessine<br>
+            </td>
+            <td style="background-color: rgb(115, 82, 58);">
+                118<br>Og<br>Oganesson<br>
+            </td>
+        </tr>
+      
+
+    </table>
+    <table style="width: 80%; margin-top: 10px; text-align: center; border:1px;">
+        <tr>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(204, 188, 159);">
+                57<br>La<br>Lanthanum<br>
+            </td>
+            <td style="background-color: rgb(175, 134, 52);">
+                58<br>Ce<br>Cerium<br>
+            </td>
+            <td style="background-color: rgb(201, 138, 21);">
+                59<br>Pr<br>Praseodymium<br>
+            </td>
+            <td style="background-color: rgb(148, 107, 37);">
+                60<br>Nd<br>Neodymium<br>
+            </td>
+            <td style="background-color: rgb(77, 151, 105);">
+                61<br>Pm<br>Promethium<br>
+            </td>
+            <td style="background-color: rgb(119, 84, 32);">
+                62<br>Sm<br>Samarium<br>
+            </td>
+            <td style="background-color: rgb(206, 148, 72);">
+                63<br>Eu<br>Europium<br>
+            </td>
+            <td style="background-color: rgb(180, 107, 22);">
+                64<br>Gd<br>Gadolinium<br>
+            </td>
+            <td style="background-color: rgb(144, 209, 148);">
+                65<br>Tb<br>Terbium<br>
+            </td>
+            <td style="background-color: rgb(58, 155, 172);">
+                66<br>Dy<br>Dysprosium<br>
+            </td>
+            <td style="background-color: rgb(189, 137, 109);">
+                67<br>Ho<br>Holmium<br>
+            </td>
+            <td style="background-color: rgb(190, 105, 76);">
+                68<br>Er<br>Erbium<br>
+            </td>
+            <td style="background-color: rgb(197, 76, 60);">
+                69<br>Tm<br>Thulium<br>
+            </td>
+            <td style="background-color: rgb(221, 18, 18);">
+                70<br>Yb<br>Ytterbium<br>
+            </td>
+            <td style="background-color: rgb(240, 172, 172);">
+                71<br>Lu<br>Lutetium<br>
+            </td>
+        </tr>
+        <tr>
+            </td>
+        </tr>
+        <tr>
+            <td style="background-color: rgb(204, 188, 159);">
+                89<br>Ac<br>Actinium<br>
+            </td>
+            <td style="background-color: rgb(189, 174, 145);">
+                90<br>Th<br>Thorium<br>
+            </td>
+            <td style="background-color: rgb(174, 159, 131);">
+                91<br>Pa<br>Protactinium<br>
+            </td>
+            <td style="background-color: rgb(159, 144, 118);">
+                92<br>U<br>Uranium<br>
+            </td>
+            <td style="background-color: rgb(144, 129, 104);">
+                93<br>Np<br>Neptunium<br>
+            </td>
+            <td style="background-color: rgb(129, 114, 91);">
+                94<br>Pu<br>Plutonium<br>
+            </td>
+            <td style="background-color: rgb(114, 99, 79);">
+                95<br>Am<br>Americium<br>
+            </td>
+            <td style="background-color: rgb(99, 84, 67);">
+                96<br>Cm<br>Curium<br>
+            </td>
+            <td style="background-color: rgb(207, 134, 65);">
+                97<br>Bk<br>Berkelium<br>
+            </td>
+            <td style="background-color: rgb(163, 97, 50);">
+                98<br>Cf<br>Californium<br>
+            </td>
+            <td style="background-color: rgb(194, 140, 111);">
+                99<br>Es<br>Einsteinium<br>
+            </td>
+            <td style="background-color: rgb(214, 112, 77);">
+                100<br>Fm<br>Fermium<br>
+            </td>
+            <td style="background-color: rgb(231, 30, 3);">
+                101<br>Md<br>Mendelevium<br>
+            </td>
+            <td style="background-color: rgb(216, 77, 77);">
+                102<br>No<br>Nobelium<br>
+            </td>
+            <td style="background-color: rgb(153, 50, 50);">
+                103<br>Lr<br>Lawrencium<br>
+            </td>
+        </tr>
+    </table>
+    </center>
+</body>
+
+</html>
